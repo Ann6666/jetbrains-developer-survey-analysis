@@ -46,7 +46,7 @@ developer tools
 1. Restructuring the raw dataset
 
 2. The original survey data contains a very large number of columns because many answers are stored in separate fields.
-A Python function was written to reorganize the dataset and reduce the number of columns while preserving all information.
+A Python script(src/main.py) was written to reorganize the dataset and reduce the number of columns while preserving all information.
 
 3. Extracting job role information from multiple columns
 
